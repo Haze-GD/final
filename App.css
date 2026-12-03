@@ -1,0 +1,211 @@
+/* ================== Page ================== */
+body {
+  display: block;
+  place-items: normal; /* annule le centrage du index.css de Vite */
+  margin: 0;
+  background-color: #1f2127;
+  color: #e8e9ed;
+  font-family: system-ui, sans-serif;
+}
+
+.app {
+  max-width: 1250px;
+  margin: 0 auto;
+  padding: 24px 16px;
+  text-align: left;
+  overflow-x: auto;
+}
+
+h1 {
+  font-size: 28px;
+}
+
+h2 {
+  font-size: 20px;
+  margin-top: 28px;
+}
+
+/* Texte caché à l'écran mais lu par les lecteurs d'écran */
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+}
+
+/* Contour visible quand on navigue au clavier */
+:focus-visible {
+  outline: 3px solid #8ab4ff;
+  outline-offset: 2px;
+}
+
+/* ================== Synthèse (les 3 cartes) ================== */
+.resume {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.carte {
+  min-width: 180px;
+  padding: 16px;
+  background-color: #2a2d35;
+  border-left: 5px solid #555a66;
+  border-radius: 8px;
+}
+
+.carte-valeur {
+  display: block;
+  font-size: 32px;
+  font-weight: bold;
+}
+
+.carte-label {
+  color: #aab0bd;
+}
+
+.carte-ok {
+  border-left-color: #2ecc71;
+}
+
+.carte-off {
+  border-left-color: #8a8f9c;
+}
+
+/* ================== Recherche ================== */
+.recherche {
+  max-width: 420px;
+  margin-bottom: 12px;
+}
+
+.recherche label {
+  display: block;
+  margin-bottom: 4px;
+  font-size: 14px;
+  color: #aab0bd;
+}
+
+.recherche input {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 9px 12px;
+  font-size: 16px;
+  color: #fff;
+  background-color: #2a2d35;
+  border: 1px solid #555a66;
+  border-radius: 6px;
+}
+
+.compteur {
+  color: #aab0bd;
+  font-size: 14px;
+}
+
+/* ================== Tableau ================== */
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th,
+td {
+  text-align: left;
+  padding: 10px 12px;
+  border-bottom: 1px solid #343741;
+  white-space: nowrap;
+}
+
+th {
+  color: #aab0bd;
+  font-size: 14px;
+}
+
+.vide {
+  text-align: center;
+  padding: 32px;
+  color: #aab0bd;
+}
+
+/* Petit rond de couleur devant "En ligne" / "Hors ligne" */
+.point {
+  margin-right: 8px;
+}
+
+.point-on {
+  color: #2ecc71;
+}
+
+.point-off {
+  color: #c22525;
+}
+
+/* ================== Jauges ================== */
+.jauge {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.piste {
+  position: relative;
+  width: 220px;
+  height: 34px;
+  background-color: #3a3d45;
+  border-radius: 17px;
+  overflow: hidden;
+}
+
+.remplissage {
+  height: 100%;
+  background-color: #4f8ef7;
+  transition: width 0.3s ease;
+}
+
+/* Au-dessus du seuil, la barre devient orange */
+.remplissage-alerte {
+  background-color: #d9822b;
+}
+
+.valeur {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  font-size: 17px;
+  font-weight: bold;
+  text-shadow: 0 0 3px #000;
+}
+
+.alerte {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background-color: #c0392b;
+  color: #fff;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+/* ================== Boutons ================== */
+.btn {
+  border: 1px solid transparent;
+  border-radius: 6px;
+  padding: 8px 18px;
+  font-size: 16px;
+  color: #fff;
+  cursor: pointer;
+}
+
+.btn-on {
+  background-color: #1a7f37;
+}
+
+.btn-off {
+  background-color: #c22525;
+}

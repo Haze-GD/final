@@ -1,0 +1,97 @@
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #fefee2;
+  color: #303030;
+}
+
+.header {
+  background: #9146ff;
+  color: #fefee2;
+  text-align: center;
+  padding: 40px 20px;
+  border-bottom: 4px solid #303030;
+}
+
+.header-titre {
+  margin: 0;
+  font-family: Impact, "Arial Black", sans-serif;
+  font-size: clamp(2.5rem, 8vw, 5rem);
+  text-transform: uppercase;
+}
+
+.header-sous-titre {
+  margin: 10px 0 0;
+  font-weight: bold;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+}
+
+.fond {
+  background: #fefee2;
+  padding-top: 30px;
+}
+
+.recherche {
+  display: block;
+  margin: 0 auto;
+  width: 320px;
+  max-width: 80%;
+  padding: 10px;
+  font-size: 1rem;
+  border: 3px solid #303030;
+}
+
+.concerts {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 30px 24px;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 24px;
+}
+
+.concert {
+  background: #fefee2;
+  padding: 14px 18px;
+  border: 3px solid #303030;
+}
+
+.concert:hover {
+  transform: translate(-3px, -3px);
+}
+
+.concert-jour {
+  display: inline-block;
+  margin: 0 0 10px;
+  padding: 3px 10px;
+  background: #9146ff;
+  color: #fefee2;
+  font-weight: bold;
+  text-transform: uppercase;
+}
+
+.concert-horaire {
+  margin: 0;
+  color: #303030;
+  font-weight: bold;
+}
+
+.concert-artiste {
+  margin: 6px 0;
+  color: #303030;
+  font-family: Impact, "Arial Black", sans-serif;
+  font-size: 1.6rem;
+  text-transform: uppercase;
+}
+
+.concert-scene {
+  margin: 0;
+  color: #9146ff;
+  font-weight: bold;
+}
+
+.concert-style {
+  margin: 4px 0 0;
+  color: #303030;
+}
